@@ -8,19 +8,17 @@ void task1()
 {
     GameCollection gc;
 
-    Game game1("GTA VI", "Rockstar", 2026, 429.00, Platform::PS5);
-    Game game2("GTA V", "Rockstar", 2013, 199.00, Platform::PC);
-    Game game3("Goat Simulator", "Some Studio", 2014, 59.00, Platform::PC);
-    Game game4("Super Mario", "Nintendo Switch", 2017, 89.00, Platform::Switch);
-    Game game5("Wiedzmin 3", "CD Project", 2014, 279.00, Platform::PC);
+    Game game1("GTA VI", "Rockstar", 2026, 429.99, Platform::PS5);
+    Game game2("GTA V", "Rockstar", 2013, 199.99, Platform::PC);
+    Game game3("Goat Simulator", "Some Studio", 2014, 59.99, Platform::PC);
+    Game game4("Super Mario", "Nintendo Switch", 2017, 89.99, Platform::Switch);
+    Game game5("The witcher 3", "CD Project", 2014, 229.99, Platform::PC);
 
     gc.AddGame(game1);
     gc.AddGame(game2);
     gc.AddGame(game3);
     gc.AddGame(game4);
     gc.AddGame(game5);
-
-    int actionMenuTopMargin = 10;
 
     const char* options[] =
     {
@@ -37,25 +35,18 @@ void task1()
         "Show numer of games on specific platform"
     };
 
-    int actionIdx = ChooseAction("ACTIONS:", options, 11, actionMenuTopMargin);
+    while (true)
+    {
+        system("cls");
 
-    CallFunctionOnIdx(actionIdx, gc);
+        int actionMenuTopMargin = 5;
 
-    /*
-    gc.DisplayAllGames();
+        gc.DisplayGameTitles(actionMenuTopMargin);
 
-    gc.DisplayByPlatform(Platform::PC);
+        int actionIdx = ChooseAction("ACTIONS:", options, 11, actionMenuTopMargin);
 
-    cout << "Deleting GTA V...\n\n";
-
-    gc.DeleteByTitle("GTA V");
-
-    gc.DisplayAllGames();
-
-    gc.SortByPriceAsc();
-
-    gc.DisplayAllGames();
-    */
+        CallFunctionOnIdx(actionIdx, gc);
+    }
 }
 
 void task2()
@@ -66,4 +57,6 @@ void task2()
 int main()
 {
     task1();
+    //task2();
 }
+

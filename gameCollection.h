@@ -8,6 +8,8 @@ enum class Platform { PS4, PS5, Xbox, Switch, PC, Unknown };
 
 std::ostream& operator<<(std::ostream& os, Platform p);
 
+Platform ChoosePlatform(int topMargin);
+
 struct Game {
 
     // data members
@@ -40,12 +42,15 @@ struct GameCollection {
     const Game* SearchByTitle(const std::string& title) const;
     void DisplayByPlatform(Platform p) const;
     void SortByPriceAsc();
-    double PriceSum() const;
-    double PriceAvg() const;
-    const Game* LeastExpensive() const;
-    const Game* MostExpensive() const;
-    unsigned int NumberOfGamesOnPlatform(Platform p) const;
+    double CalculateTotalValue() const;
+    double CalculateAveragePrice() const;
+    const Game* FindCheapestGame() const;
+    const Game* FindMostExpensiveGame() const;
+    unsigned int CountGamesOnPlatform(Platform p) const;
+    void DisplayGameTitles(int& margin) const;
 };
 
 
-void CallFunctionOnIdx(int idx, GameCollection gc);
+int ChooseGame(const GameCollection& gc, int topMargin);
+
+void CallFunctionOnIdx(int idx, GameCollection &gc);

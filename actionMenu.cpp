@@ -79,5 +79,7 @@ int ChooseAction(const char* text, const char* option[], const int N, const int 
 			break;
 		}
 	}
+	std::cout << '\n';
+
 	return chosenOpt;
 }

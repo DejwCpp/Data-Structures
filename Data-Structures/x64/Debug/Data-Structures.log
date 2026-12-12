@@ -1,7 +1,2 @@
-﻿  actionMenu.cpp
-  Data-Structures.cpp
-  gameCollection.cpp
-  Generowanie kodu...
-C:\Users\dejwc\OneDrive\Desktop\Data-Structures\gameCollection.cpp(218,1): warning C4172: zwracanie adresu lokalnej zmiennej lub tymczasowej : cheapestGame
-C:\Users\dejwc\OneDrive\Desktop\Data-Structures\gameCollection.cpp(235,1): warning C4172: zwracanie adresu lokalnej zmiennej lub tymczasowej : mostExpensiveGame
-  Data-Structures.vcxproj -> C:\Users\dejwc\OneDrive\Desktop\Data-Structures\x64\Debug\Data-Structures.exe
+﻿  Data-Structures.cpp
+  Data-Structures.vcxproj -> C:\Users\48733\Desktop\Data-Structures\x64\Debug\Data-Structures.exe
